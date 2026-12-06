@@ -38,7 +38,7 @@ I lead GalaLayo, a cybersecurity firm that helps organizations find security wea
 | --- | --- |
 | ![Penetration testing](https://img.shields.io/badge/Penetration%20testing-A01E3A?style=flat) | Burp Suite Pro, OWASP ZAP, Nmap, Wireshark, Metasploit, Postman, Kali Linux |
 | ![Vulnerability management](https://img.shields.io/badge/Vulnerability%20management-A01E3A?style=flat) | Tenable.sc, Nessus, Qualys VMDR, Rapid7 InsightVM and Nexpose, OpenVAS |
-| ![Software development](https://img.shields.io/badge/Software%20development-0E7490?style=flat) | Python, JavaScript, SQL, GitHub, GitLab, Supabase, PostgreSQL, MySQL, Oracle Database |
+| ![Software development](https://img.shields.io/badge/Software%20development-0E7490?style=flat) | Python, JavaScript, SQL, GitHub, GitLab, Supabase, Codex, PostgreSQL, MySQL, Oracle Database |
 | ![AI development and search](https://img.shields.io/badge/AI%20development%20and%20search-6D28D9?style=flat) | LangChain, CrewAI, Ollama, OpenSearch, Qdrant |
 | ![AI assistants](https://img.shields.io/badge/AI%20assistants-6D28D9?style=flat) | ChatGPT, Microsoft Copilot, Claude, Gemini |
 | ![Cloud and identity security](https://img.shields.io/badge/Cloud%20and%20identity%20security-C2410C?style=flat) | AWS IAM, CloudTrail, GuardDuty, AWS Security Hub, AWS WAF, Azure Security Center, Microsoft Entra ID, Okta, CyberArk, BeyondTrust, Ping Identity |
