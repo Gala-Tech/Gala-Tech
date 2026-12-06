@@ -23,7 +23,7 @@ I lead GalaLayo, a cybersecurity firm that helps organizations find security wea
 | Project | What it does |
 | --- | --- |
 | **GalaLayo Pen Test AI** | A local AI-assisted workspace for authorized penetration testing and reporting. It helps testers organize assessment work, review findings, and prepare client reports. |
-| **Layo AI** | An AI security platform in development to help teams inventory AI systems and agents, understand what they can access, and validate the controls that govern them. |
+| **LayoAI** | An AI security platform in development to help teams inventory AI systems and agents, understand what they can access, and validate the controls that govern them. |
 
 ## Tools I work with
 
